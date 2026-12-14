@@ -1,0 +1,5 @@
+let student = "Maria";
+let grade = 95;
+
+console.log(student);
+console.log(grade);
